@@ -1,0 +1,23 @@
+{
+    "name": "Spin District",
+    "short_name": "Spin District",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#220E50",
+    "theme_color": "#220E50",
+    "description": "Play Spin District on a phone with motion sensors.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
