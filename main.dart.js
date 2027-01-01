@@ -25556,7 +25556,7 @@ ud:function ud(a){this.a=a},
 adV:function adV(a){this.a=a},
 awC(){var s=t.Sc,r=s.h("en<b_.T,f2?>"),q=r.h("hC<b_.T>")
 return new A.ky(new A.hC(new A.XX(),new A.en(A.aQr(),new A.uP(v.G.window,"devicemotion",!1,s),r),q),q.h("ky<b_.T,f2>"))},
-aGG(a){var s,r,q,p=null,o=a.rotationRate,n=a.acceleration,m=o==null,l=m?p:o.beta,k=m?p:o.gamma,j=m?p:o.alpha
+aGG(a){var s,r,q,p=null,o=a.rotationRate,n=a.acceleration,m=o==null,l=m?p:o.alpha,k=m?p:o.beta,j=m?p:o.gamma
 m=n==null
 s=m?p:n.x
 r=m?p:n.y
